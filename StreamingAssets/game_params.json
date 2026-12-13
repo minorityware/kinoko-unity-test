@@ -1,0 +1,1680 @@
+{
+ "buildId": "UNITY TEST 2026-1213a",
+ "fieldW": 100,
+ "fieldH": 150,
+ "tray": {
+  "capacity": 6,
+  "adBonus": 3,
+  "maxCapacity": 9
+ },
+ "placement": {
+  "clusterRate": 0.4,
+  "objectSpacing": 0.34,
+  "maxIncidentalCover": 0.65
+ },
+ "audio": {
+  "bgmVolume": 0.05,
+  "seVolume": 1.0,
+  "bgm": {
+   "tempo": 72,
+   "chords": [
+    [
+     261.63,
+     329.63,
+     392.0
+    ],
+    [
+     220.0,
+     261.63,
+     329.63
+    ],
+    [
+     174.61,
+     220.0,
+     261.63
+    ],
+    [
+     196.0,
+     246.94,
+     293.66
+    ]
+   ],
+   "melody": [
+    523.25,
+    0,
+    659.25,
+    587.33,
+    523.25,
+    0,
+    440.0,
+    0,
+    349.23,
+    0,
+    440.0,
+    523.25,
+    587.33,
+    0,
+    493.88,
+    0
+   ]
+  }
+ },
+ "test": {
+  "unlockAllStages": true
+ },
+ "appearance": {
+  "sizeTiers": [
+   0.8,
+   1.0,
+   1.2
+  ],
+  "depthBias": 0.6,
+  "tiltMaxDeg": 12,
+  "riverTiltMaxDeg": 5,
+  "flipRate": 0.5,
+  "minTapPx": 48,
+  "refFieldPx": 390
+ },
+ "ads": {
+  "interstitialEveryClears": 3,
+  "interstitialSeconds": 3,
+  "rewardedSeconds": 3,
+  "questUnlock": true,
+  "questMaxSlots": 3
+ },
+ "tutorial": {
+  "enabled": true
+ },
+ "idleHint": {
+  "seconds": 10
+ },
+ "opening": {
+  "enabled": true,
+  "title": "ヒミツのちょうさだん",
+  "subtitle": "もりの なかまを さがそう！"
+ },
+ "waterFx": {
+  "bobSeconds": 2.4,
+  "rippleSeconds": 2.8,
+  "sinkWarnMs": 800
+ },
+ "night": {
+  "darkness": 0.78,
+  "lightRadius": 40,
+  "lightFeather": 18,
+  "startX": 50,
+  "startY": 78,
+  "bats": 3,
+  "guaranteedAnimalTypes": 2
+ },
+ "combo": {
+  "scaleSemitones": [
+   0,
+   2,
+   4,
+   7,
+   9,
+   12,
+   14,
+   16,
+   19,
+   21,
+   24
+  ],
+  "maxSteps": 10
+ },
+ "creatures": {
+  "butterflies": 3,
+  "bugs": 2,
+  "birds": 1,
+  "bug": true,
+  "roamAsTargets": true,
+  "birdMin": 9000,
+  "birdMax": 16000
+ },
+ "discovery": {
+  "shrinkScale": 0.55,
+  "halfHideRate": 0.08,
+  "halfHideCovMin": 0.4,
+  "halfHideCovMax": 0.6,
+  "birdCarryMinStage": 2,
+  "birdCarryIntervalMin": 15000,
+  "birdCarryIntervalMax": 30000,
+  "birdCarrySpeed": 16,
+  "birdCarryFirstDelayMin": 5000,
+  "birdCarryFirstDelayMax": 9000
+ },
+ "fx": {
+  "butterfly": {
+   "img": "assets/fx_butterfly.png",
+   "aspect": 1.434
+  },
+  "bird": {
+   "img": "assets/fx_bird.png",
+   "aspect": 1.169
+  },
+  "bug": {
+   "img": "assets/fx_bug.png",
+   "aspect": 1.324
+  },
+  "leaf": {
+   "img": "assets/fx_leaf.png",
+   "aspect": 1.076
+  },
+  "turtle": {
+   "img": "assets/fx_turtle.png",
+   "aspect": 1.81
+  },
+  "birdCarrier": {
+   "img": "assets/fx_bird_carrier.png",
+   "aspect": 1.919
+  },
+  "turtleCarrier": {
+   "img": "assets/fx_turtle_carrier.png",
+   "aspect": 1.719
+  }
+ },
+ "worlds": {
+  "forest": {
+   "name": "森",
+   "bg": "assets/bg_forest.jpg"
+  },
+  "river": {
+   "name": "川辺",
+   "bg": "assets/bg_river.jpg"
+  },
+  "pond": {
+   "name": "池",
+   "bg": "assets/bg_pond.jpg"
+  },
+  "cave": {
+   "name": "洞窟",
+   "bg": "assets/bg_cave.jpg",
+   "anchorObject": "stalagmite"
+  }
+ },
+ "river": {
+  "flowSpeed": 10,
+  "spawnInterval": 2400,
+  "maxOnScreen": 5,
+  "waterHalfWidth": 12,
+  "pathX": [
+   [
+    0,
+    47
+   ],
+   [
+    15,
+    47
+   ],
+   [
+    30,
+    44
+   ],
+   [
+    45,
+    55
+   ],
+   [
+    60,
+    60
+   ],
+   [
+    75,
+    52
+   ],
+   [
+    90,
+    40
+   ],
+   [
+    105,
+    36
+   ],
+   [
+    120,
+    42
+   ],
+   [
+    135,
+    38
+   ],
+   [
+    150,
+    33
+   ]
+  ],
+  "vehicles": [
+   {
+    "id": "leaf",
+    "img": "assets/fx_leaf.png",
+    "aspect": 1.076,
+    "wMul": 1.8,
+    "weight": 50
+   },
+   {
+    "id": "log",
+    "img": "assets/obj_log.png",
+    "aspect": 1.836,
+    "wMul": 2.4,
+    "weight": 30
+   },
+   {
+    "id": "turtle",
+    "img": "assets/fx_turtle_carrier.png",
+    "aspect": 1.719,
+    "wMul": 2.1,
+    "weight": 20
+   }
+  ],
+  "sinkRate": 0.25,
+  "sinkDownMin": 2500,
+  "sinkDownMax": 4500,
+  "sinkUpMin": 6000,
+  "sinkUpMax": 9000
+ },
+ "pond": {
+  "turtleCount": 2,
+  "turtleW": 24,
+  "turtleSpeed": 3.0,
+  "path": [
+   [
+    52,
+    18
+   ],
+   [
+    62,
+    55
+   ],
+   [
+    74,
+    30
+   ],
+   [
+    86,
+    68
+   ],
+   [
+    97,
+    38
+   ]
+  ],
+  "sinkDownMin": 3000,
+  "sinkDownMax": 5000,
+  "sinkUpMin": 7000,
+  "sinkUpMax": 11000,
+  "landZones": [
+   [
+    0,
+    25
+   ],
+   [
+    106,
+    150
+   ]
+  ]
+ },
+ "types": [
+  {
+   "id": "aka_bigdots",
+   "name": "あか大てん",
+   "img": "assets/m_aka_bigdots.png",
+   "aspect": 0.824
+  },
+  {
+   "id": "aka_smalldots",
+   "name": "あか小てん",
+   "img": "assets/m_aka_smalldots.png",
+   "aspect": 0.85
+  },
+  {
+   "id": "ao",
+   "name": "あお",
+   "img": "assets/m_ao.png",
+   "aspect": 0.755
+  },
+  {
+   "id": "sorairo",
+   "name": "そらいろ",
+   "img": "assets/m_sorairo.png",
+   "aspect": 0.858
+  },
+  {
+   "id": "cream",
+   "name": "クリーム",
+   "img": "assets/m_cream.png",
+   "aspect": 0.847
+  },
+  {
+   "id": "ki_stripe",
+   "name": "きいろシマ",
+   "img": "assets/m_ki_stripe.png",
+   "aspect": 0.792
+  },
+  {
+   "id": "pink_frill",
+   "name": "ピンクフリル",
+   "img": "assets/m_pink_frill.png",
+   "aspect": 0.721
+  },
+  {
+   "id": "pink_stripe",
+   "name": "ピンクシマ",
+   "img": "assets/m_pink_stripe.png",
+   "aspect": 0.858
+  },
+  {
+   "id": "murasaki_star",
+   "name": "むらさき星",
+   "img": "assets/m_murasaki_star.png",
+   "aspect": 0.816
+  },
+  {
+   "id": "murasaki_frill",
+   "name": "むらさきフリル",
+   "img": "assets/m_murasaki_frill.png",
+   "aspect": 0.997
+  },
+  {
+   "id": "chairo_mini",
+   "name": "ちゃいろミニ",
+   "img": "assets/m_chairo_mini.png",
+   "aspect": 0.744
+  },
+  {
+   "id": "teal_dots",
+   "name": "ティールてん",
+   "img": "assets/m_teal_dots.png",
+   "aspect": 0.866
+  },
+  {
+   "id": "white_browndots",
+   "name": "しろちゃてん",
+   "img": "assets/m_white_browndots.png",
+   "aspect": 0.861
+  },
+  {
+   "id": "navy_moon",
+   "name": "こん月",
+   "img": "assets/m_navy_moon.png",
+   "aspect": 0.947
+  },
+  {
+   "id": "nemuri",
+   "name": "ねむり",
+   "img": "assets/m_nemuri.png",
+   "aspect": 0.879
+  },
+  {
+   "id": "midori_leaf",
+   "name": "みどり葉かさ",
+   "img": "assets/m_midori_leaf.png",
+   "aspect": 0.8
+  },
+  {
+   "id": "hikari",
+   "name": "ひかり",
+   "img": "assets/m_hikari.png",
+   "aspect": 0.892,
+   "worlds": [
+    "cave"
+   ]
+  },
+  {
+   "id": "animal_butterfly",
+   "name": "ちょうちょ",
+   "img": "assets/fx_butterfly.png",
+   "aspect": 1.434,
+   "animal": true,
+   "sizeMul": 0.95,
+   "worlds": [
+    "forest",
+    "river",
+    "pond"
+   ]
+  },
+  {
+   "id": "animal_bug",
+   "name": "てんとうむし",
+   "img": "assets/fx_bug.png",
+   "aspect": 1.324,
+   "animal": true,
+   "sizeMul": 0.8,
+   "worlds": [
+    "forest",
+    "river",
+    "pond"
+   ]
+  },
+  {
+   "id": "animal_turtle",
+   "name": "カメ",
+   "img": "assets/fx_turtle.png",
+   "aspect": 1.81,
+   "animal": true,
+   "sizeMul": 1.3,
+   "worlds": [
+    "river",
+    "pond"
+   ]
+  },
+  {
+   "id": "animal_rikugame",
+   "name": "リクガメ",
+   "img": "assets/animal_rikugame.png",
+   "aspect": 1.45,
+   "animal": true,
+   "sizeMul": 1.15,
+   "worlds": [
+    "forest"
+   ]
+  },
+  {
+   "id": "animal_risu",
+   "name": "リス",
+   "img": "assets/animal_risu.png",
+   "aspect": 0.9,
+   "animal": true,
+   "sizeMul": 0.95,
+   "worlds": [
+    "forest"
+   ]
+  },
+  {
+   "id": "animal_nezumi",
+   "night": true,
+   "eyeY": 0.3,
+   "eyeSpread": 0.16,
+   "name": "ネズミ",
+   "img": "assets/animal_nezumi.png",
+   "aspect": 0.847,
+   "animal": true,
+   "sizeMul": 0.8,
+   "worlds": [
+    "forest",
+    "cave"
+   ],
+   "cave": true
+  },
+  {
+   "id": "animal_araiguma",
+   "night": true,
+   "eyeY": 0.34,
+   "eyeSpread": 0.17,
+   "name": "アライグマ",
+   "img": "assets/animal_araiguma.png",
+   "aspect": 0.866,
+   "animal": true,
+   "sizeMul": 1.2,
+   "worlds": [
+    "forest"
+   ]
+  },
+  {
+   "id": "animal_kuma",
+   "name": "くま",
+   "img": "assets/animal_kuma.png",
+   "aspect": 0.632,
+   "animal": true,
+   "sizeMul": 1.4,
+   "worlds": [
+    "forest"
+   ]
+  },
+  {
+   "id": "animal_bird",
+   "name": "スズメ",
+   "img": "assets/animal_bird_ground.png",
+   "aspect": 1.121,
+   "animal": true,
+   "sizeMul": 0.9,
+   "worlds": [
+    "forest",
+    "river",
+    "pond"
+   ]
+  },
+  {
+   "id": "animal_fukurou",
+   "night": true,
+   "eyeY": 0.3,
+   "eyeSpread": 0.18,
+   "name": "フクロウ",
+   "img": "assets/animal_fukurou.png",
+   "aspect": 0.747,
+   "animal": true,
+   "sizeMul": 1.05,
+   "worlds": [
+    "forest",
+    "river",
+    "pond",
+    "cave"
+   ],
+   "perchOnly": true,
+   "cave": true
+  },
+  {
+   "id": "animal_koumori",
+   "name": "コウモリ",
+   "img": "assets/animal_koumori.png",
+   "aspect": 1.949,
+   "animal": true,
+   "night": true,
+   "nightOnly": true,
+   "eyeY": 0.38,
+   "eyeSpread": 0.1,
+   "sizeMul": 1.3,
+   "worlds": [
+    "forest",
+    "river",
+    "pond",
+    "cave"
+   ],
+   "cave": true
+  },
+  {
+   "id": "animal_tanuki",
+   "name": "タヌキ",
+   "img": "assets/animal_tanuki.png",
+   "aspect": 0.911,
+   "animal": true,
+   "night": true,
+   "nightOnly": true,
+   "eyeY": 0.3,
+   "eyeSpread": 0.17,
+   "sizeMul": 1.2,
+   "worlds": [
+    "forest",
+    "river",
+    "pond"
+   ]
+  },
+  {
+   "id": "animal_kitsune",
+   "name": "キツネ",
+   "img": "assets/animal_kitsune.png",
+   "aspect": 0.911,
+   "animal": true,
+   "night": true,
+   "nightOnly": true,
+   "eyeY": 0.34,
+   "eyeSpread": 0.17,
+   "sizeMul": 1.15,
+   "worlds": [
+    "forest",
+    "river",
+    "pond"
+   ]
+  },
+  {
+   "id": "animal_hebi",
+   "name": "ヘビ",
+   "img": "assets/animal_hebi.png",
+   "aspect": 0.947,
+   "animal": true,
+   "night": true,
+   "nightOnly": true,
+   "eyeY": 0.24,
+   "eyeSpread": 0.16,
+   "sizeMul": 1.05,
+   "worlds": [
+    "forest",
+    "river",
+    "pond",
+    "cave"
+   ],
+   "cave": true
+  },
+  {
+   "id": "animal_tokage",
+   "name": "トカゲ",
+   "img": "assets/animal_tokage.png",
+   "aspect": 0.939,
+   "animal": true,
+   "night": true,
+   "nightOnly": true,
+   "eyeY": 0.28,
+   "eyeSpread": 0.18,
+   "sizeMul": 0.95,
+   "worlds": [
+    "forest",
+    "river",
+    "pond",
+    "cave"
+   ],
+   "cave": true
+  },
+  {
+   "id": "animal_obake",
+   "name": "おばけ",
+   "img": "assets/animal_obake.png",
+   "aspect": 1.05,
+   "animal": true,
+   "night": true,
+   "nightOnly": true,
+   "eyeY": 0.42,
+   "eyeSpread": 0.17,
+   "sizeMul": 1.1,
+   "worlds": [
+    "forest",
+    "river",
+    "pond",
+    "cave"
+   ],
+   "cave": true
+  },
+  {
+   "id": "animal_bird_fly",
+   "name": "ことり",
+   "img": "assets/fx_bird.png",
+   "aspect": 1.169,
+   "animal": true,
+   "sizeMul": 0.95,
+   "worlds": [
+    "forest",
+    "river",
+    "pond"
+   ],
+   "roamOnly": true
+  },
+  {
+   "id": "animal_kumo",
+   "name": "クモ",
+   "img": "assets/animal_kumo.png",
+   "aspect": 1.726,
+   "animal": true,
+   "cave": true,
+   "eyeY": 0.45,
+   "eyeSpread": 0.18,
+   "sizeMul": 1.15,
+   "worlds": [
+    "cave"
+   ]
+  },
+  {
+   "id": "animal_mogura",
+   "name": "モグラ",
+   "img": "assets/animal_mogura.png",
+   "aspect": 1.318,
+   "animal": true,
+   "cave": true,
+   "eyeY": 0.38,
+   "eyeSpread": 0.16,
+   "sizeMul": 1.2,
+   "worlds": [
+    "cave"
+   ]
+  }
+ ],
+ "kinGroups": [
+  [
+   "aka_bigdots",
+   "aka_smalldots"
+  ],
+  [
+   "ao",
+   "sorairo"
+  ],
+  [
+   "pink_frill",
+   "pink_stripe"
+  ],
+  [
+   "murasaki_star",
+   "murasaki_frill"
+  ],
+  [
+   "ki_stripe",
+   "cream"
+  ],
+  [
+   "hikari",
+   "ao"
+  ]
+ ],
+ "objects": [
+  {
+   "id": "tree",
+   "img": "assets/obj_tree.png",
+   "aspect": 0.829,
+   "w": 36,
+   "occluder": true,
+   "heavy": true,
+   "shrinkable": true,
+   "worlds": [
+    "forest",
+    "river",
+    "pond"
+   ],
+   "name": "木"
+  },
+  {
+   "id": "tree_pine",
+   "img": "assets/obj_tree_pine.png",
+   "aspect": 0.492,
+   "w": 23,
+   "occluder": true,
+   "heavy": true,
+   "shrinkable": true,
+   "worlds": [
+    "forest",
+    "river",
+    "pond"
+   ],
+   "name": "まつの木"
+  },
+  {
+   "id": "tree_sakura",
+   "img": "assets/obj_tree_sakura.png",
+   "aspect": 0.982,
+   "w": 34,
+   "occluder": true,
+   "heavy": true,
+   "shrinkable": true,
+   "worlds": [
+    "forest",
+    "river",
+    "pond"
+   ],
+   "name": "さくらの木"
+  },
+  {
+   "id": "stump",
+   "img": "assets/obj_stump.png",
+   "aspect": 1.064,
+   "w": 25,
+   "occluder": true,
+   "heavy": true,
+   "worlds": [
+    "forest",
+    "river",
+    "pond"
+   ],
+   "name": "切り株"
+  },
+  {
+   "id": "rock",
+   "img": "assets/obj_rock.png",
+   "aspect": 1.101,
+   "w": 21,
+   "occluder": true,
+   "heavy": true,
+   "worlds": [
+    "forest",
+    "river",
+    "pond",
+    "cave"
+   ],
+   "name": "岩"
+  },
+  {
+   "id": "bush",
+   "img": "assets/obj_bush.png",
+   "aspect": 1.162,
+   "w": 27,
+   "occluder": true,
+   "worlds": [
+    "forest",
+    "river",
+    "pond"
+   ],
+   "name": "茂み"
+  },
+  {
+   "id": "leafpile",
+   "img": "assets/obj_leafpile.png",
+   "aspect": 1.597,
+   "w": 27,
+   "occluder": true,
+   "worlds": [
+    "forest",
+    "river",
+    "pond"
+   ],
+   "name": "落ち葉"
+  },
+  {
+   "id": "fern",
+   "img": "assets/obj_fern.png",
+   "aspect": 1.124,
+   "w": 23,
+   "occluder": true,
+   "worlds": [
+    "forest",
+    "river",
+    "pond"
+   ],
+   "name": "シダ"
+  },
+  {
+   "id": "log",
+   "img": "assets/obj_log.png",
+   "aspect": 1.836,
+   "w": 29,
+   "occluder": true,
+   "heavy": true,
+   "worlds": [
+    "forest",
+    "river",
+    "pond"
+   ],
+   "name": "丸太"
+  },
+  {
+   "id": "flowers",
+   "img": "assets/obj_flowers.png",
+   "aspect": 1.392,
+   "w": 21,
+   "occluder": true,
+   "worlds": [
+    "forest",
+    "river",
+    "pond"
+   ],
+   "name": "花"
+  },
+  {
+   "id": "stalagmite",
+   "img": "assets/obj_stalagmite.png",
+   "aspect": 0.516,
+   "w": 17,
+   "occluder": true,
+   "heavy": true,
+   "worlds": [
+    "cave"
+   ],
+   "name": "石筍"
+  },
+  {
+   "id": "crystal",
+   "img": "assets/obj_crystal.png",
+   "aspect": 0.795,
+   "w": 24,
+   "occluder": true,
+   "heavy": true,
+   "worlds": [
+    "cave"
+   ],
+   "name": "水晶"
+  },
+  {
+   "id": "rubble",
+   "img": "assets/obj_rubble.png",
+   "aspect": 1.743,
+   "w": 27,
+   "occluder": true,
+   "worlds": [
+    "cave"
+   ],
+   "name": "がれき"
+  },
+  {
+   "id": "glowmoss",
+   "img": "assets/obj_glowmoss.png",
+   "aspect": 1.258,
+   "w": 26,
+   "occluder": true,
+   "worlds": [
+    "cave"
+   ],
+   "name": "光る苔"
+  }
+ ],
+ "stageParams": [
+  {
+   "total": 12,
+   "types": 4,
+   "slots": 1,
+   "perMin": 3,
+   "perMax": 3,
+   "kinRate": 0,
+   "hideRate": 0,
+   "stackRate": 0,
+   "stackDepth": 2,
+   "overlap": 0,
+   "objects": 5,
+   "halfHideRate": 0
+  },
+  {
+   "total": 18,
+   "types": 4,
+   "slots": 1,
+   "perMin": 4,
+   "perMax": 5,
+   "kinRate": 0,
+   "hideRate": 0.07,
+   "stackRate": 0,
+   "stackDepth": 2,
+   "overlap": 0,
+   "objects": 6,
+   "halfHideRate": 0
+  },
+  {
+   "total": 20,
+   "types": 4,
+   "slots": 1,
+   "perMin": 5,
+   "perMax": 5,
+   "kinRate": 0,
+   "hideRate": 0.1,
+   "stackRate": 0.05,
+   "stackDepth": 2,
+   "overlap": 0.05,
+   "objects": 6,
+   "halfHideRate": 0.05
+  },
+  {
+   "total": 24,
+   "types": 4,
+   "slots": 2,
+   "perMin": 6,
+   "perMax": 6,
+   "kinRate": 0.5,
+   "hideRate": 0.1,
+   "stackRate": 0.08,
+   "stackDepth": 2,
+   "overlap": 0.08,
+   "objects": 7
+  },
+  {
+   "night": true,
+   "total": 28,
+   "types": 5,
+   "slots": 2,
+   "perMin": 5,
+   "perMax": 6,
+   "kinRate": 0.5,
+   "hideRate": 0.12,
+   "stackRate": 0.1,
+   "stackDepth": 2,
+   "overlap": 0.1,
+   "objects": 7
+  },
+  {
+   "total": 32,
+   "types": 5,
+   "slots": 2,
+   "perMin": 6,
+   "perMax": 7,
+   "kinRate": 0.6,
+   "hideRate": 0.12,
+   "stackRate": 0.12,
+   "stackDepth": 3,
+   "overlap": 0.12,
+   "objects": 8
+  },
+  {
+   "total": 36,
+   "types": 6,
+   "slots": 2,
+   "perMin": 6,
+   "perMax": 6,
+   "kinRate": 0.6,
+   "hideRate": 0.15,
+   "stackRate": 0.14,
+   "stackDepth": 3,
+   "overlap": 0.15,
+   "objects": 8
+  },
+  {
+   "total": 40,
+   "types": 7,
+   "slots": 3,
+   "perMin": 5,
+   "perMax": 6,
+   "kinRate": 0.7,
+   "hideRate": 0.15,
+   "stackRate": 0.16,
+   "stackDepth": 3,
+   "overlap": 0.18,
+   "objects": 9
+  },
+  {
+   "total": 44,
+   "types": 8,
+   "slots": 3,
+   "perMin": 5,
+   "perMax": 6,
+   "kinRate": 0.7,
+   "hideRate": 0.18,
+   "stackRate": 0.18,
+   "stackDepth": 3,
+   "overlap": 0.2,
+   "objects": 9
+  },
+  {
+   "night": true,
+   "total": 48,
+   "types": 8,
+   "slots": 3,
+   "perMin": 6,
+   "perMax": 6,
+   "kinRate": 0.8,
+   "hideRate": 0.2,
+   "stackRate": 0.2,
+   "stackDepth": 3,
+   "overlap": 0.22,
+   "objects": 10
+  },
+  {
+   "world": "river",
+   "total": 15,
+   "types": 4,
+   "slots": 1,
+   "perMin": 5,
+   "perMax": 5,
+   "kinRate": 0,
+   "hideRate": 0.07,
+   "stackRate": 0,
+   "stackDepth": 2,
+   "overlap": 0,
+   "objects": 6,
+   "flowing": 2,
+   "vehicles": [
+    "leaf",
+    "log"
+   ],
+   "sinkRate": 0,
+   "flowSpeed": 9
+  },
+  {
+   "world": "river",
+   "total": 24,
+   "types": 5,
+   "slots": 2,
+   "perMin": 6,
+   "perMax": 6,
+   "kinRate": 0.5,
+   "hideRate": 0.08,
+   "stackRate": 0.05,
+   "stackDepth": 2,
+   "overlap": 0.05,
+   "objects": 7,
+   "flowing": 3,
+   "vehicles": [
+    "leaf",
+    "log",
+    "turtle"
+   ],
+   "sinkRate": 0.3,
+   "flowSpeed": 11
+  },
+  {
+   "world": "pond",
+   "total": 20,
+   "types": 4,
+   "slots": 2,
+   "perMin": 5,
+   "perMax": 5,
+   "kinRate": 0,
+   "hideRate": 0.08,
+   "stackRate": 0.05,
+   "stackDepth": 2,
+   "overlap": 0.04,
+   "objects": 6,
+   "turtles": 2
+  },
+  {
+   "night": true,
+   "world": "river",
+   "total": 28,
+   "types": 6,
+   "slots": 2,
+   "perMin": 5,
+   "perMax": 6,
+   "kinRate": 0.5,
+   "hideRate": 0.12,
+   "stackRate": 0.08,
+   "stackDepth": 2,
+   "overlap": 0.08,
+   "objects": 8,
+   "flowing": 3,
+   "vehicles": [
+    "leaf",
+    "log",
+    "turtle"
+   ],
+   "sinkRate": 0.25,
+   "flowSpeed": 10,
+   "halfHideRate": 0.12
+  },
+  {
+   "world": "cave",
+   "total": 18,
+   "types": 4,
+   "slots": 1,
+   "perMin": 4,
+   "perMax": 5,
+   "kinRate": 0,
+   "hideRate": 0.06,
+   "stackRate": 0,
+   "stackDepth": 2,
+   "overlap": 0,
+   "objects": 5,
+   "halfHideRate": 0,
+   "birdCarry": false
+  },
+  {
+   "world": "cave",
+   "total": 22,
+   "types": 4,
+   "slots": 2,
+   "perMin": 5,
+   "perMax": 6,
+   "kinRate": 0.3,
+   "hideRate": 0.08,
+   "stackRate": 0.05,
+   "stackDepth": 2,
+   "overlap": 0.04,
+   "objects": 6,
+   "birdCarry": false
+  },
+  {
+   "world": "cave",
+   "total": 26,
+   "types": 5,
+   "slots": 2,
+   "perMin": 5,
+   "perMax": 6,
+   "kinRate": 0.4,
+   "hideRate": 0.1,
+   "stackRate": 0.08,
+   "stackDepth": 2,
+   "overlap": 0.06,
+   "objects": 6,
+   "birdCarry": false
+  },
+  {
+   "world": "cave",
+   "total": 30,
+   "types": 5,
+   "slots": 2,
+   "perMin": 6,
+   "perMax": 6,
+   "kinRate": 0.5,
+   "hideRate": 0.12,
+   "stackRate": 0.1,
+   "stackDepth": 2,
+   "overlap": 0.08,
+   "objects": 7,
+   "birdCarry": false
+  },
+  {
+   "world": "cave",
+   "total": 34,
+   "types": 6,
+   "slots": 2,
+   "perMin": 5,
+   "perMax": 6,
+   "kinRate": 0.5,
+   "hideRate": 0.13,
+   "stackRate": 0.12,
+   "stackDepth": 2,
+   "overlap": 0.1,
+   "objects": 7,
+   "birdCarry": false
+  },
+  {
+   "world": "cave",
+   "total": 36,
+   "types": 6,
+   "slots": 3,
+   "perMin": 6,
+   "perMax": 6,
+   "kinRate": 0.6,
+   "hideRate": 0.14,
+   "stackRate": 0.13,
+   "stackDepth": 3,
+   "overlap": 0.12,
+   "objects": 8,
+   "birdCarry": false
+  },
+  {
+   "world": "cave",
+   "total": 40,
+   "types": 7,
+   "slots": 3,
+   "perMin": 5,
+   "perMax": 6,
+   "kinRate": 0.6,
+   "hideRate": 0.15,
+   "stackRate": 0.15,
+   "stackDepth": 3,
+   "overlap": 0.14,
+   "objects": 8,
+   "birdCarry": false
+  },
+  {
+   "world": "cave",
+   "total": 44,
+   "types": 7,
+   "slots": 3,
+   "perMin": 6,
+   "perMax": 6,
+   "kinRate": 0.7,
+   "hideRate": 0.16,
+   "stackRate": 0.16,
+   "stackDepth": 3,
+   "overlap": 0.16,
+   "objects": 9,
+   "birdCarry": false
+  },
+  {
+   "world": "cave",
+   "total": 46,
+   "types": 8,
+   "slots": 3,
+   "perMin": 5,
+   "perMax": 6,
+   "kinRate": 0.7,
+   "hideRate": 0.18,
+   "stackRate": 0.18,
+   "stackDepth": 3,
+   "overlap": 0.18,
+   "objects": 9,
+   "birdCarry": false
+  },
+  {
+   "world": "cave",
+   "total": 54,
+   "types": 8,
+   "slots": 3,
+   "perMin": 6,
+   "perMax": 7,
+   "kinRate": 0.8,
+   "hideRate": 0.2,
+   "stackRate": 0.2,
+   "stackDepth": 3,
+   "overlap": 0.2,
+   "objects": 10,
+   "birdCarry": false,
+   "special": true
+  }
+ ],
+ "difficulty": {
+  "labels": [
+   "普通",
+   "ちょっと難しい",
+   "難しい",
+   "すごく難しい"
+  ],
+  "rampLevels": [
+   0,
+   0,
+   1,
+   1,
+   2,
+   2,
+   3,
+   3
+  ],
+  "cycleLevels": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "rateMul": [
+   0.7,
+   1.0,
+   1.15,
+   1.3
+  ],
+  "maxRate": 0.25
+ },
+ "collection": {
+  "items": [
+   {
+    "id": "cat",
+    "name": "ねこフィギュア",
+    "img": "assets/col_cat.png",
+    "aspect": 0.659,
+    "cat": "どうぶつフィギュア"
+   },
+   {
+    "id": "dog",
+    "name": "いぬフィギュア",
+    "img": "assets/col_dog.png",
+    "aspect": 0.741,
+    "cat": "どうぶつフィギュア"
+   },
+   {
+    "id": "rabbit",
+    "name": "うさぎフィギュア",
+    "img": "assets/col_rabbit.png",
+    "aspect": 0.552,
+    "cat": "どうぶつフィギュア"
+   },
+   {
+    "id": "panda",
+    "name": "パンダフィギュア",
+    "img": "assets/col_panda.png",
+    "aspect": 0.646,
+    "cat": "どうぶつフィギュア"
+   },
+   {
+    "id": "penguin",
+    "name": "ペンギンフィギュア",
+    "img": "assets/col_penguin.png",
+    "aspect": 0.732,
+    "cat": "どうぶつフィギュア"
+   },
+   {
+    "id": "frog",
+    "name": "かえるフィギュア",
+    "img": "assets/col_frog.png",
+    "aspect": 0.787,
+    "cat": "どうぶつフィギュア"
+   },
+   {
+    "id": "seaturtle",
+    "name": "ウミガメフィギュア",
+    "img": "assets/col_seaturtle.png",
+    "aspect": 1.519,
+    "cat": "どうぶつフィギュア"
+   },
+   {
+    "id": "owl",
+    "name": "フクロウフィギュア",
+    "img": "assets/col_owl.png",
+    "aspect": 0.701,
+    "cat": "どうぶつフィギュア"
+   },
+   {
+    "id": "fox",
+    "name": "きつねフィギュア",
+    "img": "assets/col_fox.png",
+    "aspect": 0.77,
+    "cat": "どうぶつフィギュア"
+   },
+   {
+    "id": "bear",
+    "name": "くまフィギュア",
+    "img": "assets/col_bear.png",
+    "aspect": 0.585,
+    "cat": "どうぶつフィギュア"
+   },
+   {
+    "id": "elephant",
+    "name": "ぞうフィギュア",
+    "img": "assets/col_elephant.png",
+    "aspect": 0.987,
+    "cat": "どうぶつフィギュア"
+   },
+   {
+    "id": "giraffe",
+    "name": "きりんフィギュア",
+    "img": "assets/col_giraffe.png",
+    "aspect": 0.543,
+    "cat": "どうぶつフィギュア"
+   },
+   {
+    "id": "hedgehog",
+    "name": "ハリネズミフィギュア",
+    "img": "assets/col_hedgehog.png",
+    "aspect": 1.069,
+    "cat": "どうぶつフィギュア"
+   },
+   {
+    "id": "car_red",
+    "name": "あかいミニカー",
+    "img": "assets/col_car_red.png",
+    "aspect": 1.505,
+    "cat": "ミニカー・のりもの"
+   },
+   {
+    "id": "car_blue",
+    "name": "あおいミニカー",
+    "img": "assets/col_car_blue.png",
+    "aspect": 1.493,
+    "cat": "ミニカー・のりもの"
+   },
+   {
+    "id": "taxi",
+    "name": "タクシーのミニカー",
+    "img": "assets/col_taxi.png",
+    "aspect": 1.434,
+    "cat": "ミニカー・のりもの"
+   },
+   {
+    "id": "bus",
+    "name": "バスのミニカー",
+    "img": "assets/col_bus.png",
+    "aspect": 1.527,
+    "cat": "ミニカー・のりもの"
+   },
+   {
+    "id": "scooter",
+    "name": "スクーターのミニカー",
+    "img": "assets/col_scooter.png",
+    "aspect": 1.418,
+    "cat": "ミニカー・のりもの"
+   },
+   {
+    "id": "truck",
+    "name": "トラックのミニカー",
+    "img": "assets/col_truck.png",
+    "aspect": 1.725,
+    "cat": "ミニカー・のりもの"
+   },
+   {
+    "id": "firetruck",
+    "name": "しょうぼうしゃのミニカー",
+    "img": "assets/col_firetruck.png",
+    "aspect": 1.693,
+    "cat": "ミニカー・のりもの"
+   },
+   {
+    "id": "train",
+    "name": "きしゃのミニカー",
+    "img": "assets/col_train.png",
+    "aspect": 1.482,
+    "cat": "ミニカー・のりもの"
+   },
+   {
+    "id": "airplane",
+    "name": "ひこうきのミニカー",
+    "img": "assets/col_airplane.png",
+    "aspect": 1.716,
+    "cat": "ミニカー・のりもの"
+   },
+   {
+    "id": "sailboat",
+    "name": "ヨットのミニカー",
+    "img": "assets/col_sailboat.png",
+    "aspect": 0.899,
+    "cat": "ミニカー・のりもの"
+   },
+   {
+    "id": "bicycle",
+    "name": "じてんしゃのミニカー",
+    "img": "assets/col_bicycle.png",
+    "aspect": 1.486,
+    "cat": "ミニカー・のりもの"
+   },
+   {
+    "id": "balloon",
+    "name": "ききゅうのミニカー",
+    "img": "assets/col_balloon.png",
+    "aspect": 0.711,
+    "cat": "ミニカー・のりもの"
+   },
+   {
+    "id": "helicopter",
+    "name": "ヘリコプターのミニカー",
+    "img": "assets/col_helicopter.png",
+    "aspect": 1.47,
+    "cat": "ミニカー・のりもの"
+   },
+   {
+    "id": "key",
+    "name": "きんのカギ",
+    "img": "assets/col_key.png",
+    "aspect": 0.497,
+    "cat": "アクセサリー・こもの"
+   },
+   {
+    "id": "ring",
+    "name": "ゆびわ",
+    "img": "assets/col_ring.png",
+    "aspect": 0.934,
+    "cat": "アクセサリー・こもの"
+   },
+   {
+    "id": "necklace",
+    "name": "パールのネックレス",
+    "img": "assets/col_necklace.png",
+    "aspect": 1.009,
+    "cat": "アクセサリー・こもの"
+   },
+   {
+    "id": "bracelet",
+    "name": "ビーズのブレスレット",
+    "img": "assets/col_bracelet.png",
+    "aspect": 1.082,
+    "cat": "アクセサリー・こもの"
+   },
+   {
+    "id": "hairpin",
+    "name": "ほしのヘアピン",
+    "img": "assets/col_hairpin.png",
+    "aspect": 0.722,
+    "cat": "アクセサリー・こもの"
+   },
+   {
+    "id": "ribbon",
+    "name": "ピンクのリボン",
+    "img": "assets/col_ribbon.png",
+    "aspect": 1.12,
+    "cat": "アクセサリー・こもの"
+   },
+   {
+    "id": "button",
+    "name": "あかいボタン",
+    "img": "assets/col_button.png",
+    "aspect": 0.996,
+    "cat": "アクセサリー・こもの"
+   },
+   {
+    "id": "coin",
+    "name": "きんのコイン",
+    "img": "assets/col_coin.png",
+    "aspect": 1.004,
+    "cat": "アクセサリー・こもの"
+   },
+   {
+    "id": "envelope",
+    "name": "ハートのてがみ",
+    "img": "assets/col_envelope.png",
+    "aspect": 1.408,
+    "cat": "アクセサリー・こもの"
+   },
+   {
+    "id": "pocketwatch",
+    "name": "かいちゅうどけい",
+    "img": "assets/col_pocketwatch.png",
+    "aspect": 0.712,
+    "cat": "アクセサリー・こもの"
+   },
+   {
+    "id": "glasses",
+    "name": "まるいメガネ",
+    "img": "assets/col_glasses.png",
+    "aspect": 2.24,
+    "cat": "アクセサリー・こもの"
+   },
+   {
+    "id": "umbrella",
+    "name": "しましまのかさ",
+    "img": "assets/col_umbrella.png",
+    "aspect": 0.706,
+    "cat": "アクセサリー・こもの"
+   },
+   {
+    "id": "teacup",
+    "name": "ティーカップ",
+    "img": "assets/col_teacup.png",
+    "aspect": 1.346,
+    "cat": "アクセサリー・こもの"
+   },
+   {
+    "id": "candle",
+    "name": "ろうそく",
+    "img": "assets/col_candle.png",
+    "aspect": 0.588,
+    "cat": "くらしのこもの"
+   },
+   {
+    "id": "lantern",
+    "name": "ランタン",
+    "img": "assets/col_lantern.png",
+    "aspect": 0.631,
+    "cat": "くらしのこもの"
+   },
+   {
+    "id": "book",
+    "name": "えほん",
+    "img": "assets/col_book.png",
+    "aspect": 1.05,
+    "cat": "くらしのこもの"
+   },
+   {
+    "id": "pencil",
+    "name": "えんぴつ",
+    "img": "assets/col_pencil.png",
+    "aspect": 5.657,
+    "cat": "くらしのこもの"
+   },
+   {
+    "id": "dice",
+    "name": "サイコロ",
+    "img": "assets/col_dice.png",
+    "aspect": 1.741,
+    "cat": "くらしのこもの"
+   },
+   {
+    "id": "marble",
+    "name": "ビーだま",
+    "img": "assets/col_marble.png",
+    "aspect": 0.996,
+    "cat": "くらしのこもの"
+   },
+   {
+    "id": "bell",
+    "name": "きんのベル",
+    "img": "assets/col_bell.png",
+    "aspect": 0.781,
+    "cat": "くらしのこもの"
+   },
+   {
+    "id": "musicbox",
+    "name": "オルゴール",
+    "img": "assets/col_musicbox.png",
+    "aspect": 1.417,
+    "cat": "くらしのこもの"
+   },
+   {
+    "id": "snowglobe",
+    "name": "スノードーム",
+    "img": "assets/col_snowglobe.png",
+    "aspect": 0.83,
+    "cat": "くらしのこもの"
+   },
+   {
+    "id": "compass",
+    "name": "コンパス",
+    "img": "assets/col_compass.png",
+    "aspect": 0.749,
+    "cat": "くらしのこもの"
+   },
+   {
+    "id": "magnifier",
+    "name": "むしめがね",
+    "img": "assets/col_magnifier.png",
+    "aspect": 1.0,
+    "cat": "くらしのこもの"
+   }
+  ],
+  "treasureW": 16
+ }
+}
