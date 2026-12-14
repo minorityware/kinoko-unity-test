@@ -1,5 +1,5 @@
 {
- "buildId": "UNITY TEST 2026-1213d",
+ "buildId": "UNITY TEST 2026-1214f",
  "fieldW": 100,
  "fieldH": 150,
  "tray": {
@@ -99,7 +99,7 @@
   "sinkWarnMs": 800
  },
  "night": {
-  "darkness": 0.78,
+  "darkness": 0.94,
   "lightRadius": 40,
   "lightFeather": 18,
   "startX": 50,
@@ -421,6 +421,42 @@
    ]
   },
   {
+   "id": "sakura",
+   "name": "さくら",
+   "img": "assets/m_sakura.png",
+   "aspect": 0.834
+  },
+  {
+   "id": "yuki",
+   "name": "ゆき",
+   "img": "assets/m_yuki.png",
+   "aspect": 0.811
+  },
+  {
+   "id": "taiyou",
+   "name": "たいよう",
+   "img": "assets/m_taiyou.png",
+   "aspect": 0.945
+  },
+  {
+   "id": "niji",
+   "name": "にじ",
+   "img": "assets/m_niji.png",
+   "aspect": 0.818
+  },
+  {
+   "id": "kuro_dots",
+   "name": "くろてん",
+   "img": "assets/m_kuro_dots.png",
+   "aspect": 0.853
+  },
+  {
+   "id": "midori_stripe",
+   "name": "みどりシマ",
+   "img": "assets/m_midori_stripe.png",
+   "aspect": 0.742
+  },
+  {
    "id": "animal_butterfly",
    "name": "ちょうちょ",
    "img": "assets/fx_butterfly.png",
@@ -704,6 +740,85 @@
    "worlds": [
     "cave"
    ]
+  },
+  {
+   "id": "animal_usagi",
+   "name": "ウサギ",
+   "img": "assets/animal_usagi.png",
+   "aspect": 0.889,
+   "animal": true,
+   "sizeMul": 1.0,
+   "worlds": [
+    "forest",
+    "river",
+    "pond"
+   ]
+  },
+  {
+   "id": "animal_harinezumi",
+   "name": "ハリネズミ",
+   "img": "assets/animal_harinezumi.png",
+   "aspect": 0.876,
+   "animal": true,
+   "sizeMul": 0.95,
+   "worlds": [
+    "forest"
+   ]
+  },
+  {
+   "id": "animal_kaeru",
+   "name": "カエル",
+   "img": "assets/animal_kaeru.png",
+   "aspect": 0.913,
+   "animal": true,
+   "sizeMul": 0.95,
+   "worlds": [
+    "river",
+    "pond",
+    "forest"
+   ]
+  },
+  {
+   "id": "animal_ahiru",
+   "name": "アヒル",
+   "img": "assets/animal_ahiru.png",
+   "aspect": 0.724,
+   "animal": true,
+   "sizeMul": 0.95,
+   "worlds": [
+    "river",
+    "pond"
+   ]
+  },
+  {
+   "id": "animal_shika",
+   "name": "シカ",
+   "img": "assets/animal_shika.png",
+   "aspect": 0.847,
+   "animal": true,
+   "sizeMul": 1.25,
+   "worlds": [
+    "forest"
+   ]
+  },
+  {
+   "id": "animal_hotaru",
+   "name": "ホタル",
+   "img": "assets/animal_hotaru.png",
+   "aspect": 1.191,
+   "animal": true,
+   "night": true,
+   "nightOnly": true,
+   "eyeY": 0.34,
+   "eyeSpread": 0.12,
+   "sizeMul": 0.85,
+   "worlds": [
+    "forest",
+    "river",
+    "pond",
+    "cave"
+   ],
+   "cave": true
   }
  ],
  "kinGroups": [
@@ -730,6 +845,22 @@
   [
    "hikari",
    "ao"
+  ],
+  [
+   "sakura",
+   "pink_frill"
+  ],
+  [
+   "yuki",
+   "white_browndots"
+  ],
+  [
+   "taiyou",
+   "ki_stripe"
+  ],
+  [
+   "midori_stripe",
+   "midori_leaf"
   ]
  ],
  "objects": [
