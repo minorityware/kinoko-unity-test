@@ -1,5 +1,5 @@
 {
- "buildId": "UNITY TEST 2026-1220a",
+ "buildId": "UNITY TEST 2026-1220b",
  "fieldW": 100,
  "fieldH": 150,
  "tray": {
@@ -13,7 +13,7 @@
   "maxIncidentalCover": 0.65
  },
  "audio": {
-  "bgmVolume": 0.5,
+  "bgmVolume": 0.6,
   "seVolume": 1.0,
   "bgm": {
    "tempo": 72,
