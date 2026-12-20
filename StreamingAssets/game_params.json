@@ -1,5 +1,5 @@
 {
- "buildId": "UNITY TEST 2026-1220b",
+ "buildId": "UNITY TEST 2026-1221a",
  "fieldW": 100,
  "fieldH": 150,
  "tray": {
@@ -76,17 +76,21 @@
   "refFieldPx": 390
  },
  "ads": {
-  "interstitialEveryClears": 3,
+  "interstitialEveryClears": 4,
   "interstitialSeconds": 3,
   "rewardedSeconds": 3,
   "questUnlock": true,
-  "questMaxSlots": 3
+  "questMaxSlots": 3,
+  "interstitialFirstClears": 5,
+  "interstitialCooldownSeconds": 180,
+  "rewardedGuardSeconds": 180
  },
  "tutorial": {
   "enabled": true
  },
  "idleHint": {
-  "seconds": 10
+  "seconds": 10,
+  "firstStageSeconds": 6
  },
  "opening": {
   "enabled": true,
@@ -1161,7 +1165,7 @@
    "objects": 9
   },
   {
-   "total": 44,
+   "total": 40,
    "types": 8,
    "slots": 3,
    "perMin": 5,
@@ -1175,7 +1179,7 @@
   },
   {
    "night": true,
-   "total": 48,
+   "total": 42,
    "types": 8,
    "slots": 3,
    "perMin": 6,
@@ -1377,7 +1381,7 @@
   },
   {
    "world": "cave",
-   "total": 44,
+   "total": 40,
    "types": 7,
    "slots": 3,
    "perMin": 6,
@@ -1392,7 +1396,7 @@
   },
   {
    "world": "cave",
-   "total": 46,
+   "total": 42,
    "types": 8,
    "slots": 3,
    "perMin": 5,
@@ -1407,7 +1411,7 @@
   },
   {
    "world": "cave",
-   "total": 54,
+   "total": 46,
    "types": 8,
    "slots": 3,
    "perMin": 6,
@@ -1424,7 +1428,7 @@
  ],
  "difficulty": {
   "labels": [
-   "普通",
+   "やさしい",
    "ちょっと難しい",
    "難しい",
    "すごく難しい"
@@ -1451,7 +1455,33 @@
    1.15,
    1.3
   ],
-  "maxRate": 0.25
+  "maxRate": 0.25,
+  "stageLevels": [
+   0,
+   0,
+   1,
+   1,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   0,
+   1,
+   1,
+   2,
+   0,
+   0,
+   1,
+   1,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3
+  ]
  },
  "collection": {
   "items": [
